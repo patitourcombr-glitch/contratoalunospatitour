@@ -1,0 +1,5 @@
+{
+  "name": "FINAL :d Patitour - Gestão de Turismo Pedagógico",
+  "description": "Sistema completo para gestão de contratos, viagens e controle de alunos para a agência Patitour, com integração simulada de pagamentos Asaas e geração de contratos em PDF.",
+  "requestFramePermissions": []
+}
